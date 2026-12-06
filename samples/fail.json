@@ -1,0 +1,414 @@
+{
+  "applications": [
+    {
+      "id": "fail-stated-amount",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f01",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {
+        "school_exemption": "1",
+        "school_taxable_value": "1"
+      }
+    },
+    {
+      "id": "fail-underage-age65",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "general",
+        "age65"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f02",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "fail-undeclared-late",
+      "tax_year": 2026,
+      "filed": "2026-05-01",
+      "declared_late": false,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f03",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "fail-past-late-window",
+      "tax_year": 2026,
+      "filed": "2029-02-02",
+      "declared_late": true,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f04",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {
+        "last_late_day": "2028-04-30"
+      }
+    },
+    {
+      "id": "fail-dv-past-window",
+      "tax_year": 2026,
+      "filed": "2032-02-02",
+      "declared_late": true,
+      "exemptions": [
+        "dv100"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f05",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "fail-surviving-spouse-dv-late",
+      "tax_year": 2026,
+      "filed": "2029-02-02",
+      "declared_late": true,
+      "exemptions": [
+        "surviving_spouse_dv"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f06",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "fail-owner-shares",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f07",
+          "id_doc": "dl",
+          "pct": 90,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "fail-id-address-sign",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f08",
+          "id_doc": "none",
+          "pct": 50,
+          "birth_date": "1980-01-01"
+        },
+        {
+          "ref": "owner-f08b",
+          "id_doc": "dl",
+          "pct": 50,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": false,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": false,
+      "stated": {}
+    },
+    {
+      "id": "fail-docs-missing",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f09",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": false,
+        "heir_property": true,
+        "other_heirs_occupy": true,
+        "manufactured": true,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "fail-stacking-age65-spouse",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "age65",
+        "surviving_spouse_age65",
+        "disabled"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-f10",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1960-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "fail-stacking-dup-a",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-dup-01",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "fail-stacking-dup-b",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-dup-01",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    }
+  ]
+}

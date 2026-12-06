@@ -1,0 +1,13 @@
+samples/valid.json:valid-age65-disabled-2026 stacking info: both disabled and age65 claimed; one 60,000 school exemption applies (a different taxing unit may allow both local exemptions) (Tax Code 11.13(h))
+samples/valid.json:valid-late-2025 deadline info: statute last_late_day is 2028-02-01 (Tax Code 11.431(a), 31.02(a)); Form 50-114 wording (two years after filing deadline) gives 2027-04-30
+samples/valid.json:valid-heir-mh-2024 amount info: no rule loaded for tax year 2024 school exemption amounts (loaded from 2025)
+samples/valid.json:valid-heir-mh-2024 deadline info: statute last_late_day is 2027-02-01 (Tax Code 11.431(a), 31.02(a)); Form 50-114 wording (two years after filing deadline) gives 2026-04-30
+samples/valid.json:valid-heir-mh-2024 fields warning: owner owner-05 is missing birth_date; only the 65-or-older exemption is lost (Tax Code 11.43(l))
+samples/valid.json:valid-heir-mh-2024 fields warning: property.acres 25 exceeds 20; exemption stops at 20 acres (Tax Code 11.13(j))
+samples/valid.json:valid-heir-mh-2024 fields warning: property.income_pct is 10%; exemption does not apply to the income-producing portion (Tax Code 11.13(k))
+samples/valid.json:valid-dv100-2024 amount info: no rule loaded for tax year 2024 school exemption amounts (loaded from 2025)
+SUMMARY samples/valid.json:valid-general-2026 tax_year=2026 status=ok school_exemption=140000 school_taxable_value=160000 last_late_day=2029-02-01 form_last_late_day=2028-04-30 errors=0 warnings=0 infos=0 (local option exemptions 11.13(d),(n) out of scope)
+SUMMARY samples/valid.json:valid-age65-disabled-2026 tax_year=2026 status=ok school_exemption=200000 school_taxable_value=100000 last_late_day=2029-02-01 form_last_late_day=2028-04-30 errors=0 warnings=0 infos=1 (local option exemptions 11.13(d),(n) out of scope)
+SUMMARY samples/valid.json:valid-late-2025 tax_year=2025 status=ok school_exemption=140000 school_taxable_value=110000 last_late_day=2028-02-01 form_last_late_day=2027-04-30 errors=0 warnings=0 infos=1 (local option exemptions 11.13(d),(n) out of scope)
+SUMMARY samples/valid.json:valid-heir-mh-2024 tax_year=2024 status=ok school_exemption=n/a school_taxable_value=n/a last_late_day=2027-02-01 form_last_late_day=2026-04-30 errors=0 warnings=3 infos=2
+SUMMARY samples/valid.json:valid-dv100-2024 tax_year=2024 status=ok school_exemption=n/a school_taxable_value=n/a last_late_day=2030-02-01 errors=0 warnings=0 infos=1

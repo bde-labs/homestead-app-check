@@ -1,0 +1,181 @@
+{
+  "applications": [
+    {
+      "id": "valid-general-2026",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-01",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "valid-age65-disabled-2026",
+      "tax_year": 2026,
+      "filed": "2026-04-15",
+      "declared_late": false,
+      "exemptions": [
+        "general",
+        "age65",
+        "disabled"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-02",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1960-07-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "valid-late-2025",
+      "tax_year": 2025,
+      "filed": "2025-06-01",
+      "declared_late": true,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "250000",
+      "owners": [
+        {
+          "ref": "owner-03",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "valid-heir-mh-2024",
+      "tax_year": 2024,
+      "filed": "2024-06-01",
+      "declared_late": true,
+      "exemptions": [
+        "general"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-04",
+          "id_doc": "dl",
+          "pct": 50,
+          "birth_date": "1980-01-01"
+        },
+        {
+          "ref": "owner-05",
+          "id_doc": "ssn",
+          "pct": 50
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 25,
+        "income_pct": 10,
+        "on_deed": false,
+        "heir_property": true,
+        "other_heirs_occupy": true,
+        "manufactured": true,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [
+        "affidavit",
+        "death_certificate",
+        "utility_bill",
+        "heir_affidavits"
+      ],
+      "affirmation_signed": true,
+      "stated": {}
+    },
+    {
+      "id": "valid-dv100-2024",
+      "tax_year": 2024,
+      "filed": "2030-02-01",
+      "declared_late": true,
+      "exemptions": [
+        "dv100"
+      ],
+      "appraised_value": "300000",
+      "owners": [
+        {
+          "ref": "owner-06",
+          "id_doc": "dl",
+          "pct": 100,
+          "birth_date": "1980-01-01"
+        }
+      ],
+      "property": {
+        "acquired": "2020-01-01",
+        "occupied_since": "2020-01-01",
+        "acres": 1,
+        "income_pct": 0,
+        "on_deed": true,
+        "heir_property": false,
+        "other_heirs_occupy": false,
+        "manufactured": false,
+        "license_address_matches": true,
+        "address_waiver": null
+      },
+      "docs": [],
+      "affirmation_signed": true,
+      "stated": {}
+    }
+  ]
+}

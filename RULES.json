@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "school_general": {"value":"140000", "valid_from":2025, "valid_to":null, "source":"Tex. Tax Code 11.13(b) (Acts 2025, 89th Leg., R.S., Ch. 338, S.B. 4, eff. Nov. 4, 2025)"},
+    "school_elderly_disabled": {"value":"60000", "valid_from":2025, "valid_to":null, "source":"Tex. Tax Code 11.13(c) (Acts 2025, 89th Leg., R.S., Ch. 340, S.B. 23, eff. Nov. 4, 2025)"},
+    "delinquency": {"month":2, "day":1, "year_offset":1, "valid_from":2024, "valid_to":null, "source":"Tex. Tax Code 31.02(a)"},
+    "late_years": {"value":2, "valid_from":2024, "valid_to":null, "source":"Tex. Tax Code 11.431(a)"},
+    "late_years_dv": {"value":5, "valid_from":2024, "valid_to":null, "source":"Tex. Tax Code 11.439(a) (11.131 and 11.132 for the veteran only)"},
+    "deadline": {"month":5, "day":1, "relation":"before", "valid_from":2024, "valid_to":null, "source":"Tex. Tax Code 11.43(d)"},
+    "max_acres": {"value":"20", "valid_from":2024, "valid_to":null, "source":"Tex. Tax Code 11.13(j)"},
+    "age_rule": {"value":"turns 65 in the tax year", "valid_from":2024, "valid_to":null, "source":"Form 50-114 instructions; Comptroller Pub. 96-1425"}
+  },
+  "form_notes": ["Form 50-114 (Rev. 02-26) says up to two years after the filing deadline; Tax Code 11.431(a) and 31.02(a) use the delinquency date.", "General Instructions cite nonexistent Tax Code Section 11.142; manufactured homes are under 11.432."]
+}

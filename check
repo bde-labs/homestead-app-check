@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
+cd "$(dirname "$0")"
+python3 -B -m unittest discover -s tests -v
+python3 -B -m homestead_app_check samples/valid.json
+python3 -B -m homestead_app_check --json samples/valid.json | python3 -B -c 'import json,sys; assert json.load(sys.stdin)["summary"] == {"applications":5,"errors":0,"warnings":3,"infos":5}'
+status=0
+python3 -B -m homestead_app_check samples/fail.json || status=$?
+[[ $status == 1 ]]
+status=0
+output=$(python3 -B -m homestead_app_check --json samples/fail.json) || status=$?
+[[ $status == 1 ]]
+printf '%s\n' "$output" | python3 -B -c 'import json,sys; assert json.load(sys.stdin)["summary"] == {"applications":12,"errors":20,"warnings":0,"infos":6}'
+status=0
+python3 -B -m homestead_app_check missing-file.json >/dev/null 2>/dev/null || status=$?
+[[ $status == 2 ]]
+status=0
+python3 -B -m homestead_app_check >/dev/null 2>/dev/null || status=$?
+[[ $status == 2 ]]
+[[ -z $(find . -type d -name __pycache__ -print -quit) ]]

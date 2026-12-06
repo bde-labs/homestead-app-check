@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "homestead-app-check"
+version = "0.1.0"
+description = "Check synthetic Texas homestead exemption applications for rule and data errors."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["homestead", "texas", "validation", "property-tax"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+dependencies = []
+
+[project.scripts]
+homestead-app-check = "homestead_app_check:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/homestead-app-check"
+Repository = "https://github.com/bde-labs/homestead-app-check"
+Issues = "https://github.com/bde-labs/homestead-app-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["homestead_app_check*"]
+
+[tool.setuptools.package-data]
+homestead_app_check = ["RULES.json"]
